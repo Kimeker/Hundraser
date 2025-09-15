@@ -1,0 +1,29 @@
+import type { Metadata } from "next";
+
+import "./globals.css";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+
+export const metadata: Metadata = {
+  title: "Hundraser",
+  description: "Hitta din nästa hund hos oss!",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+      
+        className= "antialiased bg-[#ffffff] text-black"
+      >
+        <Header></Header>
+        {children}
+        <Footer></Footer>
+      </body>
+    </html>
+  );
+}
